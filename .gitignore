@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+bookings.csv
+.env
+venv/
+.streamlit/
